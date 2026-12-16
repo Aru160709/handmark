@@ -1,0 +1,28 @@
+GESTURE-CONTROLLED CAMERA & AIR CANVAS
+======================================
+
+1) PERSIAPAN (sekali saja)
+   - Python 3.10 atau 3.11  -> download di https://www.python.org/downloads/
+     (versi 3.12 ke atas belum cocok untuk MediaPipe versi ini)
+   - Buka Terminal / Command Prompt di folder ini, lalu jalankan:
+
+       pip install -r requirements.txt
+
+     atau satu per satu:
+
+       pip install opencv-python mediapipe==0.10.14 "numpy<2"
+
+2) MENJALANKAN
+       python gesture_camera_air_canvas.py
+
+   (Mac/Linux kalau perlu: python3 gesture_camera_air_canvas.py)
+
+3) CARA PAKAI GESTUR
+   - Dua tangan "L"    : bentuk kotak, tahan 2 detik, tunggu 3-2-1, foto tersimpan
+                         di folder "foto_hasil"
+   - Satu telunjuk     : menggambar garis cyan di udara
+   - Telapak terbuka   : tahan sebentar untuk menghapus semua coretan
+   - Tombol q          : keluar
+
+TIPS: gunakan ruangan terang, tangan menghadap kamera, jarak sekitar 40-80 cm.
+Lihat contoh tampilan di file contoh_hasil.png
